@@ -1,0 +1,165 @@
+{
+  "header": {
+    "brand": "RAY YAO",
+    "navLinks": [
+      { "label": "Work", "href": "#experience" },
+      { "label": "Stack", "href": "#stack" },
+      { "label": "Contact", "href": "#contact" }
+    ]
+  },
+  "hero": {
+    "eyebrow": "[ BACKEND SYSTEMS / DISTRIBUTED INFRA ]",
+    "lines": ["SHIPPING", "BACKENDS FOR", "REAL TRAFFIC"],
+    "subtitle": "I design APIs, queues, data flows, and observability layers that stay calm under load and stay readable under pressure.",
+    "cta": {
+      "label": "VIEW MY WORK",
+      "href": "#projects"
+    },
+    "command": "deploy service --region us-east-1 --strategy zero-downtime",
+    "status": "mission control / online",
+    "metrics": [
+      { "label": "LATENCY", "value": "p95 < 120ms" },
+      { "label": "SPECIALTY", "value": "APIs / EVENTS / DATA" },
+      { "label": "MODE", "value": "OBSERVABILITY FIRST" }
+    ],
+    "signals": [
+      "fault-tolerant services",
+      "clean architecture",
+      "production telemetry"
+    ],
+    "scrollHint": {
+      "label": "SCROLL TO INSPECT",
+      "target": "#about"
+    }
+  },
+  "about": {
+    "stage": "STAGE 01",
+    "label": "ABOUT",
+    "heading": "I build the systems behind the products.",
+    "paragraphs": [
+      "I'm a backend engineer with 5 years of experience designing and implementing scalable server-side systems. I specialize in API architecture, database optimization, and distributed services that handle millions of requests.",
+      "From zero to production, I own the full backend lifecycle - system design, implementation, testing, deployment, and monitoring. I believe in clean architecture, observability, and systems that fail gracefully."
+    ],
+    "focusAreas": [
+      "API Design",
+      "Database Systems",
+      "Distributed Architecture",
+      "DevOps & Infra",
+      "System Observability"
+    ],
+    "infoRows": [
+      { "label": "LOCATION", "value": "San Francisco, CA" },
+      { "label": "EXPERIENCE", "value": "5 Years" },
+      { "label": "FOCUS", "value": "Backend Systems" },
+      { "label": "STATUS", "value": "Open to Opportunities", "highlight": true }
+    ]
+  },
+  "techStack": {
+    "stage": "STAGE 02",
+    "label": "TECH STACK",
+    "heading": "TOOLS OF THE TRADE",
+    "stacks": [
+      { "icon": "circle", "category": "LANGUAGES", "tools": ["Go", "Python", "TypeScript", "SQL", "Bash"] },
+      { "icon": "triangle", "category": "FRAMEWORKS", "tools": ["Gin", "FastAPI", "Express.js", "gRPC"] },
+      { "icon": "diamond", "category": "DATABASES", "tools": ["PostgreSQL", "Redis", "MongoDB", "Elasticsearch"] },
+      { "icon": "square", "category": "INFRASTRUCTURE", "tools": ["Kubernetes", "Docker", "AWS", "GCP", "Terraform"] },
+      { "icon": "circle", "category": "MESSAGING", "tools": ["Kafka", "RabbitMQ", "NATS", "Redis Pub/Sub"] },
+      { "icon": "triangle", "category": "TOOLS", "tools": ["Git", "Prometheus", "Grafana", "Jaeger", "ArgoCD"] }
+    ]
+  },
+  "experience": {
+    "stage": "STAGE 03",
+    "label": "EXPERIENCE",
+    "heading": "BATTLE LOG",
+    "items": [
+      {
+        "role": "SENIOR BACKEND ENGINEER",
+        "company": "Stripe",
+        "period": "2022 - Present",
+        "description": "Designed and implemented a new fraud detection pipeline processing 2M+ events daily. Built real-time alerting and reduced false positives by 35%.",
+        "tags": ["Go", "Kafka", "PostgreSQL", "Kubernetes"]
+      },
+      {
+        "role": "BACKEND ENGINEER",
+        "company": "Shopify",
+        "period": "2020 - 2022",
+        "description": "Rebuilt inventory management API serving 100K+ merchants. Introduced caching layer that cut DB load by 60%.",
+        "tags": ["Ruby", "Redis", "MySQL", "GraphQL"]
+      },
+      {
+        "role": "SOFTWARE ENGINEER",
+        "company": "Datadog",
+        "period": "2019 - 2020",
+        "description": "Developed metrics ingestion service handling 10M+ data points per second. Built auto-scaling infrastructure.",
+        "tags": ["Go", "Cassandra", "gRPC", "AWS"]
+      },
+      {
+        "role": "JUNIOR DEVELOPER",
+        "company": "DigitalOcean",
+        "period": "2018 - 2019",
+        "description": "Built RESTful APIs for cloud infrastructure management. Contributed to open-source monitoring tools.",
+        "tags": ["Python", "Flask", "Docker", "PostgreSQL"]
+      }
+    ]
+  },
+  "projects": {
+    "stage": "STAGE 04",
+    "label": "PROJECTS",
+    "heading": "SIDE QUESTS",
+    "items": [
+      {
+        "title": "DISTRIBUTED KV STORE",
+        "description": "A consistent-hashing distributed key-value store with Raft consensus, automatic failover, and tunable consistency levels. Handles 100K+ ops/sec.",
+        "tags": ["Go", "Raft", "gRPC", "etcd"],
+        "links": [
+          { "label": "GITHUB", "href": "#" },
+          { "label": "LIVE", "href": "#" }
+        ]
+      },
+      {
+        "title": "EVENT-DRIVEN PIPELINE",
+        "description": "Serverless event processing pipeline with 99.99% delivery guarantee. Processes 1M+ events/day with dead-letter queue and replay.",
+        "tags": ["Python", "AWS Lambda", "SQS", "DynamoDB"],
+        "links": [
+          { "label": "GITHUB", "href": "#" },
+          { "label": "LIVE", "href": "#" }
+        ]
+      },
+      {
+        "title": "API GATEWAY",
+        "description": "High-performance API gateway with rate limiting, JWT auth, request transformation, and circuit breaker. 10K RPS throughput.",
+        "tags": ["Go", "Redis", "Envoy", "OAuth2"],
+        "links": [
+          { "label": "GITHUB", "href": "#" },
+          { "label": "LIVE", "href": "#" }
+        ]
+      },
+      {
+        "title": "METRICS AGGREGATOR",
+        "description": "Lightweight time-series metrics aggregator with downsampling, retention policies, and Grafana integration.",
+        "tags": ["Rust", "InfluxDB", "Prometheus", "Docker"],
+        "links": [
+          { "label": "GITHUB", "href": "#" },
+          { "label": "LIVE", "href": "#" }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "stage": "STAGE 05",
+    "label": "CONTACT",
+    "heading": "INSERT COIN TO CONTINUE",
+    "description": "I'm always open to discussing backend architecture, system design, or new opportunities.",
+    "email": "rayyao@dev.io",
+    "socialLinks": [
+      { "label": "GITHUB", "href": "#" },
+      { "label": "LINKEDIN", "href": "#" },
+      { "label": "TWITTER/X", "href": "#" },
+      { "label": "BLOG", "href": "#" }
+    ]
+  },
+  "footer": {
+    "leftText": "RAY YAO - BACKEND ENGINEER",
+    "rightText": "BUILT WITH REACT + TAILWIND"
+  }
+}

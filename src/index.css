@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'GeistPixelGrid';
+  src: url('/fonts/GeistPixel-Grid.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --background: 40 6% 12%;
+    --foreground: 38 100% 85%;
+    --card: 40 6% 12%;
+    --card-foreground: 38 100% 85%;
+    --popover: 40 6% 12%;
+    --popover-foreground: 38 100% 85%;
+    --primary: 33 100% 50%;
+    --primary-foreground: 40 6% 12%;
+    --secondary: 40 7% 10%;
+    --secondary-foreground: 38 100% 85%;
+    --muted: 40 7% 10%;
+    --muted-foreground: 30 10% 58%;
+    --accent: 33 100% 50%;
+    --accent-foreground: 40 6% 12%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 33 100% 50%;
+    --input: 33 100% 50%;
+    --ring: 33 100% 50%;
+    --radius: 0;
+    --sidebar-background: 40 6% 12%;
+    --sidebar-foreground: 38 100% 85%;
+    --sidebar-primary: 33 100% 50%;
+    --sidebar-primary-foreground: 40 6% 12%;
+    --sidebar-accent: 40 7% 10%;
+    --sidebar-accent-foreground: 38 100% 85%;
+    --sidebar-border: 33 100% 50%;
+    --sidebar-ring: 33 100% 50%;
+  }
+
+  html {
+    font-size: 17px;
+    scroll-behavior: smooth;
+  }
+
+  @media (min-width: 768px) {
+    html {
+      font-size: 18px;
+    }
+  }
+
+  body {
+    @apply bg-charcoal text-parchment font-body;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    @apply border-border;
+    border-radius: 0 !important;
+  }
+
+  ::selection {
+    background-color: rgba(253, 146, 0, 0.3);
+    color: #FFE5B4;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #FD9200;
+    outline-offset: 4px;
+  }
+}
+
+@layer utilities {
+  .char-glitch {
+    animation: shake 0.5s infinite;
+    animation-delay: calc(var(--char-index) * 0.1s + var(--random-delay, 0s));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .char-glitch {
+    animation: none !important;
+  }
+}
